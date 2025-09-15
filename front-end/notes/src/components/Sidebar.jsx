@@ -13,4 +13,5 @@ function Sidebar({ onAdd }) {
     </aside>
   );
 }
+
 export default Sidebar;
